@@ -1,0 +1,180 @@
+Algorithm 1
+*conversion du kg en g*
+*a kg= b×1000g*
+
+variable:a reel
+         b reel
+Debut:AFFICHER:"entrer la valeur de a"
+      LIRE(a)
+      AFFICHER:"entrer la valeur de b"
+      LIRE(b)
+      b×1000g <- a kg
+      AFFICHER: "la valeur de b×1000g"
+Fin
+
+Algorithm 2
+*resolution du seconde degre*
+*a(x×x) +bx+c =0*
+*delta=(b×b) -4ac*
+*si delta=0*
+*soit x=-b/a*
+
+Variable:a reel
+         b reel
+         c reel
+         delta reel
+         x reel
+Debut: AFFICHER: "entrer la valeur de a"
+       LIRE(a)
+       AFFICHER: " entrer la valeur de b"
+       LIRE(b)
+       AFFICHER: " entrer la valeur de c"
+       LIRE(c)
+       x<- -b/a
+       AFFICHER :" la valeur de x"
+Fin
+
+Algorithm 3
+*resolution d une forme factoriser *
+*(ax+b)(cy+d)=0*
+*soit x=-b/a*
+*soit y=-d/c*
+Variable:a reel
+         b reel
+         c reel
+         d reel
+         x reel
+         y reel
+Debut: AFFICER:"entrer la valeur de a"
+       LIRE(a)
+       AFFICHER:" entrer la valeur de b"
+       LIRE (b)
+       AFFICHER:"entrer la valeur de c"
+       LIRE(c)
+       AFFICHER:"entrer la valeur de d"
+       LIRE(d)
+       X<- -b/a
+       AFFICHER:"la valeur de x"
+       y<- -d/c
+       AFFICHER:"la valeur de y"
+Fin
+
+Algorithm 4
+*calcul poids*
+*p=m×g*
+Variable:p reel
+         m reel
+         g reel
+Debut:AFFICHER:"entrer la valeur de m"
+      LIRE(m)
+      AFFICHER:" entrer la valeur de g"
+      LIRE(g)
+      p<- m×g
+      AFFICHER:" la valeur de p"
+Fin
+
+Algorithm 5
+
+*addition et multiplication des nombres*
+*a+b×c=d*
+variable:a reel
+         b reel
+         c reel
+         d reel
+debut:AFFICHER:"entrer la valeur de a"
+      LIRE(a)
+      AFFICHER:"entrer la valeur de b"
+      LIRE(b)
+      AFFICHER:"entrer la valeur de c"
+      LIRE(c)
+      d<- a+b×c
+      AFFICHER:" la valeur de d"
+fin
+
+Algorithm 6
+*multiplication et addition des nombre*
+*(a+b)×c=d*
+variable:a reel
+         b reel
+         c reel
+         d reel
+debut:AFFICHER:"entrer la valeur de a"
+      LIRE(a)
+      AFFICHER:"entrer la valeur de b"
+      LIRE(b)
+      AFFICHER:"entrer la valeur de c"
+      LIRE(c)
+      d<- (a+b)×c
+      AFFICHER:" la valeur de d"
+fin
+
+Algorithm 7
+*division multiplication et addition des nombres*
+*a/b+c×d =e*
+variable:a reel
+         b reel
+         c reel
+         d reel 
+         e reel
+debut:AFFICHER:"entrer la valeur de a"
+      LIRE(a)
+      AFFICHER:"entrer la valeur de b"
+      LIRE(b)
+      AFFICHER:"entrer la valeur de c"
+      LIRE(c)
+      AFFICHER:" entrer la valeur de d" 
+      LIRE(d)
+      e<- a/b+c×d
+      AFFICHER:"la valeur de e"
+fin
+
+Algorithm 8
+*multiplication division et addition*
+*(a/b×c)+d=e*
+variable:a reel
+         b reel
+         c reel
+         d reel
+         e reel
+debut:AFFICHER:"entrer la valeur de a"
+      LIRE(a)
+      AFFICHER:"entrer la valeur de b"
+      LIRE(b)
+      AFFICHER:"entrer la valeur de c"
+      LIRE(c)
+      AFFICHER:"entrer la valeur de d"
+      LIRE(d)
+      e<- (a/b×c)+d
+      AFFICHER:"la valeur de e"
+fin
+
+Algorithm 9
+*resolution du premier degre*
+*ax+b=0*
+*soitx=-b/a*
+Variable:a reel
+         b reel
+         x reel
+debut:AFFICHER:" entrer la valeur de a"
+      LIRE(a)
+      AFFICHER:" entrer la valeur de b"
+      LIRE (b)
+      x<- -b/a
+      AFFICHER:" la valeur de x"
+fin
+
+Algorithm 10
+*calcul energie*
+*E= m×(c×c)*
+variable:E reel
+         m reel
+         c reel
+debut:AFFICHER:"entrer la valeur de m"
+      LIRE (m)
+      AFFICHER:"entrer la valeur de c"
+      LIRE (c)
+      E<- m×(c×c)
+      AFFICHER:"la valeur de E"
+fin
+
+
